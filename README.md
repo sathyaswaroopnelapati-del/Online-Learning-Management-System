@@ -13,7 +13,7 @@ A full-stack MERN application that allows users to upload PDF documents and auto
 - Protected routes & session handling
 
 ### 📄 Document Management
-- PDF upload with file validation
+- PDF upload with file validation upto 10MB
 - Secure storage in MongoDB
 - Document listing, updating, and deletion
 - Text extraction from uploaded PDFs
@@ -193,3 +193,15 @@ Managing frontend-backend communication via Axios
 Error handling, async operations, and structured responses
 
 Building a real-world full-stack MERN application
+
+```
+## 🌐 Live Demo
+
+🚀 Live Application:  
+https://online-learning-management-system-wksv.onrender.com/login
+
+📽 Demo & Walkthrough:  
+Check my LinkedIn post for a complete video demo and feature walkthrough:  
+https://linkedin.com/posts/your-post-link
+
+```
