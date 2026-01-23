@@ -135,13 +135,14 @@ export const API_PATHS = {
 
 ### Prerequisites
 
-Node.js (v18+)
+- Node.js (v18+)
 
-MongoDB Atlas account
+- MongoDB Atlas account
 
-OpenAI or Google Gemini API Key
+- Google Gemini API Key (from google ai studio)
 
-Setup
+### Setup
+```
 # Clone the repository
 git clone your-repo-link
 cd backend
@@ -153,20 +154,27 @@ npm run dev
 cd ../frontend
 npm install
 npm run dev
+```
 
-Environment Variables
+## Environment Variables
 
-Backend (.env)
-
+### Backend (.env)
+```
 MONGODB_URI=your_mongodb_uri
 JWT_SECRET=your_secret
-OPENAI_API_KEY=your_api_key
+JWT_EXPIRE=Token_expiry
+NODE_ENV=development or production
+MAX_FILE_SIZE=Maximum_file_upload_size
+GEMINI_API_KEY=your_api_key
 PORT=8000
+```
 
 
-Frontend (.env)
+### Frontend (.env)
 
+```
 VITE_API_URL=http://localhost:8000
+```
 
 📌 What I Learned
 
