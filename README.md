@@ -194,14 +194,12 @@ Error handling, async operations, and structured responses
 
 Building a real-world full-stack MERN application
 
-```
-** 🌐Live Demo **
+## 🌐 Live Demo
 
-🚀 Live Application:  
-https://online-learning-management-system-wksv.onrender.com/login
+**🚀 Live Application:**  
+https://online-learning-management-system-wksv.onrender.com/login  
 
-📽 Demo & Walkthrough:  
+**📽 Demo & Walkthrough:**  
 Check my LinkedIn post for a complete video demo and feature walkthrough:  
 https://linkedin.com/posts/your-post-link
 
-```
