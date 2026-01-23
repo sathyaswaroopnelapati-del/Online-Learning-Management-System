@@ -126,12 +126,14 @@ export const API_PATHS = {
   PROGRESS: {
     GET_DASHBOARD: "/api/progress/dashboard",
   },
-}; ```
+};
+```
 
 ✅ You can test all endpoints using Postman by importing the above routes and setting your BASE_URL.
 
-# 🚀 Installation
-Prerequisites
+## 🚀 Installation
+
+### Prerequisites
 
 Node.js (v18+)
 
