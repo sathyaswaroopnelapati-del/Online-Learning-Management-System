@@ -10,7 +10,7 @@ export const useAuth = () => {
   return context;
 };
 
-export const AuthProvider = {{ children }} => {
+export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -59,4 +59,16 @@ export const AuthProvider = {{ children }} => {
     localStorage.setItem('user', JSON.stringify(newUserData));
     setUser(newUserData);
   };
+
+  const value = {
+    user,
+    loading,
+    isAuthenticated,
+    login,
+    logout,
+    updateUser,
+    checkAuthStatus
+  };
+
+  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

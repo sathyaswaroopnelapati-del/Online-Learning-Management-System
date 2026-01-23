@@ -21,10 +21,20 @@ const getQuizById = async (quizId) => {
 
 const submitQuiz = async (quizId, answers) => {
     try {
-        const response = await axiosInstance.post(API_PATHS.QUIZZES.SUBMIT_QUIZ(quizId), { answers });
+        console.log('Submitting to:', API_PATHS.QUIZZES.SUBMIT_QUIZ(quizId));
+        console.log('Submitting answers:', answers);
+        
+        const response = await axiosInstance.post(
+            API_PATHS.QUIZZES.SUBMIT_QUIZ(quizId), 
+            { answers }
+        );
+        
+        console.log('Submission successful:', response.data);
         return response.data;
     } catch (error) {
-        throw error.response?.data || { message: 'Failed to submit quiz' };
+        console.error('Submit quiz error in service:', error);
+        console.error('Error response:', error.response?.data);
+        throw error.response?.data || { message: 'Failed to submit quiz.' };
     }
 };
 
