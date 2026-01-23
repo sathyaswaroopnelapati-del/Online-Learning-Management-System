@@ -127,3 +127,58 @@ export const API_PATHS = {
     GET_DASHBOARD: "/api/progress/dashboard",
   },
 };
+✅ You can test all endpoints using Postman by importing the above routes and setting your BASE_URL.
+
+🚀 Installation
+Prerequisites
+
+Node.js (v18+)
+
+MongoDB Atlas account
+
+OpenAI or Google Gemini API Key
+
+Setup
+# Clone the repository
+git clone your-repo-link
+cd backend
+npm install
+cp .env.example .env
+# Add your MongoDB URI, JWT secret, and OpenAI/Gemini API key
+npm run dev
+
+cd ../frontend
+npm install
+npm run dev
+
+Environment Variables
+
+Backend (.env)
+
+MONGODB_URI=your_mongodb_uri
+JWT_SECRET=your_secret
+OPENAI_API_KEY=your_api_key
+PORT=8000
+
+
+Frontend (.env)
+
+VITE_API_URL=http://localhost:8000
+
+📌 What I Learned
+
+Designing and building RESTful APIs
+
+Handling authentication, authorization, and secure JWT sessions
+
+Uploading and processing files with Multer
+
+Working with MongoDB schemas and Mongoose
+
+Integrating external APIs (OpenAI / Google Gemini)
+
+Managing frontend-backend communication via Axios
+
+Error handling, async operations, and structured responses
+
+Building a real-world full-stack MERN application
