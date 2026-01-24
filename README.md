@@ -201,5 +201,5 @@ https://online-learning-management-system-wksv.onrender.com/login
 
 **📽 Demo & Walkthrough:**  
 Check my LinkedIn post for a complete video demo and feature walkthrough:  
-https://linkedin.com/posts/your-post-link
+https://www.linkedin.com/posts/bindu-sravanthi_mernstack-fullstackdevelopment-webdevelopment-activity-7420832890168700929-6TYe?utm_source=share&utm_medium=member_android&rcm=ACoAAEcOrl8BuRainb_nvdTXvnZGyS6Xh8XvTrc
 
