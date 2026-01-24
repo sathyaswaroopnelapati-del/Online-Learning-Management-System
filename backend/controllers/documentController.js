@@ -209,7 +209,7 @@ export const deleteDocument = async (req, res, next) => {
     try {
         const document = await Document.findOne({
             _id: req.params.id, // Fixed from req.params.od
-            userID: req.user._id
+            userId: req.user._id
         });
 
         if (!document) {
